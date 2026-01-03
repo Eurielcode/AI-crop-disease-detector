@@ -1,0 +1,5 @@
+dataset/
+Data/
+plant_disease_model.keras
+*.docx
+__pycache__/
