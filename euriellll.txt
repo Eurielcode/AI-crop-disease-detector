@@ -1,0 +1,130 @@
+Bien sûr ! Voici une solution complète pour **tout l’exercice**. Je vais te fournir :
+
+1. Le code Java avec **Javadoc complet**.
+2. Les explications pour générer la documentation.
+3. Les réponses aux questions de l’analyse.
+
+---
+
+### **1️⃣ Student.java avec Javadoc**
+
+```java
+/**
+ * Represents a student with basic academic details.
+ * Provides methods to calculate grade and display information.
+ * 
+ * @author Euriel
+ * @version 1.0
+ */
+public class Student {
+
+    /**
+     * Name of the student
+     */
+    private String name;
+
+    /**
+     * ID of the student
+     */
+    private int id;
+
+    /**
+     * Marks obtained by the student
+     */
+    private double marks;
+
+    /**
+     * Constructor to initialize a Student object with name, id, and marks
+     * 
+     * @param name  Name of the student
+     * @param id    ID of the student
+     * @param marks Marks obtained by the student
+     */
+    public Student(String name, int id, double marks) {
+        this.name = name;
+        this.id = id;
+        this.marks = marks;
+    }
+
+    /**
+     * Calculates the grade of the student based on marks
+     * 
+     * @return grade as a character ('A', 'B', 'C', 'D', 'F')
+     */
+    public char calculateGrade() {
+        if (marks >= 90) {
+            return 'A';
+        } else if (marks >= 80) {
+            return 'B';
+        } else if (marks >= 70) {
+            return 'C';
+        } else if (marks >= 60) {
+            return 'D';
+        } else {
+            return 'F';
+        }
+    }
+
+    /**
+     * Displays the student's information including name, id, marks, and grade
+     */
+    public void displayInfo() {
+        System.out.println("Student Name: " + name);
+        System.out.println("Student ID: " + id);
+        System.out.println("Marks: " + marks);
+        System.out.println("Grade: " + calculateGrade());
+    }
+
+    /**
+     * Main method to test the Student class
+     * 
+     * @param args command-line arguments
+     */
+    public static void main(String[] args) {
+        Student s1 = new Student("John Doe", 101, 85.5);
+        s1.displayInfo();
+    }
+}
+```
+
+---
+
+### **2️⃣ Génération de la documentation Javadoc**
+
+1. Ouvre ton terminal ou invite de commandes.
+2. Place-toi dans le dossier contenant `Student.java`.
+3. Tape la commande :
+
+```
+javadoc Student.java
+```
+
+4. Cette commande crée plusieurs fichiers HTML (par défaut : `index.html`, `Student.html`, et quelques fichiers de support).
+5. Ouvre `index.html` dans un navigateur pour voir la documentation complète.
+
+---
+
+### **3️⃣ Réponses aux questions de Task 4**
+
+**1. Quels fichiers sont générés par Javadoc ?**
+
+* `index.html` → Page principale de la documentation
+* `Student.html` → Documentation détaillée de la classe `Student`
+* `allclasses-index.html`, `stylesheet.css`, et d’autres fichiers de support pour l’HTML
+
+**2. Où apparaissent les descriptions des méthodes ?**
+
+* Dans la section “Method Summary” pour un résumé rapide.
+* Dans la section “Method Detail” pour la description complète avec les tags `@param` et `@return`.
+
+**3. Que se passe-t-il si une méthode n’a pas de Javadoc ?**
+
+* Elle apparaît quand même dans la documentation mais **sans description** ni explication sur les paramètres ou la valeur retournée.
+
+---
+
+✅ Avec ça, tu as **tout le travail complet pour l’assignement** : code prêt, documentation générée, et réponses aux questions.
+
+Si tu veux, je peux aussi te montrer **comment faire le Bonus Task** avec **une deuxième classe et générer la Javadoc pour les deux fichiers en même temps**, ça te donnera des points bonus.
+
+Veux‑tu que je fasse ça ?
